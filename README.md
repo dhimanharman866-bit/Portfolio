@@ -2,7 +2,7 @@
 
 Personal portfolio website for Harmanpreet Dhiman, a final-year CSE student specialising in agentic AI systems, RAG pipelines, and full-stack AI applications.
 
-**Live at:** [your-vercel-url.vercel.app](https://your-vercel-url.vercel.app)
+**Live at:** [your-vercel-url.vercel.app](https://tinyurl.com/hkuuhnn4)
 
 ---
 
